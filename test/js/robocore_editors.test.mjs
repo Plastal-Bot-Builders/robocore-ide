@@ -17,6 +17,8 @@ function page(mode = 'code') {
     location: { hash: '#' + mode },
     document: { createElement: () => ({}), head: { appendChild() {} } },
     addEventListener: (type, fn, capture) => listeners.push({ type, fn, capture }),
+    // As in a browser where nobody asked for reduced motion (the script reads it once as it loads).
+    matchMedia: () => ({ matches: false, addEventListener() {}, removeEventListener() {} }),
     setTimeout,
     clearTimeout,
     console,
