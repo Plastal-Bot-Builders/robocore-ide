@@ -1,0 +1,283 @@
+00:00 +0: loading /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart
+00:00 +0: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: when Cog may hand blocks or code over not in Hints first; in Explain the answer and Write code for me
+00:00 +1: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: when Cog may hand blocks or code over in the blocks, Show the fix asks for a stack and leaves the project in blocks
+00:00 +2: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: into the project blocks go to the block editor as stacks, only in a blocks project
+00:00 +3: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: into the project code goes to the cursor, only in a code project
+00:00 +4: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: into the project an app whose editors take nothing offers neither
+00:00 +5: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: into the project a script may use the project's variables
+00:00 +6: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: in the panel a blocks script is drawn as a stack, with Add to my blocks and Copy
+00:00 +7: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example blink compiles and runs
+00:00 +8: /home/runner/work/robocore-ide/robocore-ide/test/cog_give_test.dart: in the panel Hints first shows the stack but does not hand it over
+00:00 +9: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:00 +10: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:00 +11: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:00 +12: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:00 +13: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:00 +14: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:00 +15: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:00 +16: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:01 +17: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:01 +18: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example button compiles and runs
+00:01 +19: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example traffic compiles and runs
+00:01 +20: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example ultrasonic compiles and runs
+00:01 +21: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example ultrasonic compiles and runs
+00:01 +22: /home/runner/work/robocore-ide/robocore-ide/test/logo_intro_test.dart: plays once, then calls onDone
+00:02 +23: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example tones compiles and runs
+00:02 +24: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example tones compiles and runs
+00:02 +25: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example tones compiles and runs
+00:02 +26: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example tones compiles and runs
+00:02 +27: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example tones compiles and runs
+00:02 +28: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example motors compiles and runs
+00:02 +29: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example imu compiles and runs
+00:03 +30: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example obstacle compiles and runs
+00:03 +31: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example obstacle compiles and runs
+00:03 +32: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: search has a Help group: pages and dialogs by name or by a word (G-11)
+00:04 +33: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: search has a Help group: pages and dialogs by name or by a word (G-11)
+00:04 +34: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: search has a Help group: pages and dialogs by name or by a word (G-11)
+00:04 +35: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: search has a Help group: pages and dialogs by name or by a word (G-11)
+00:05 +36: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example line compiles and runs
+00:05 +37: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: the Serial Monitor without a board says so, with Connect (SM-07)
+00:05 +38: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example servo compiles and runs
+00:05 +39: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: Stop works only while something runs: it stops the sketch, or cancels Verify (E-07)
+00:05 +40: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example distance compiles and runs
+00:06 +41: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: the preview board shows sonar, line, tilt and battery, and each can be held at a value (PB-01)
+00:06 +42: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example logger compiles and runs
+00:06 +43: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example logger compiles and runs
+00:06 +44: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: the Problems tab has a trash button that clears the list
+00:06 +45: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example echo compiles and runs
+00:06 +46: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: example echo compiles and runs
+00:06 +47: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: the preview board: USER is soft-filled until held, and a white LED is lit in the box yellow
+00:06 +48: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: the preview board: USER is soft-filled until held, and a white LED is lit in the box yellow
+00:06 +49: /home/runner/work/robocore-ide/robocore-ide/test/design_gaps_test.dart: the preview board: USER is soft-filled until held, and a white LED is lit in the box yellow
+00:07 +50: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: blink toggles the LED
+00:07 +51: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: an HC-SR04 read by hand (the distance blocks on an Uno) runs on the preview board
+00:07 +52: /home/runner/work/robocore-ide/robocore-ide/test/block_script_test.dart: one block, as it reads on the block
+00:07 +53: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every V2 example is the library example from firmware/RoboCore/examples
+00:07 +54: /home/runner/work/robocore-ide/robocore-ide/test/block_script_test.dart: the way an AI writes them: capitals, spelled-out units, no spaces, a bullet, a colon
+00:07 +55: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +56: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +57: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +58: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +59: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +60: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +61: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +62: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +63: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:07 +64: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:08 +65: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:08 +66: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:08 +67: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: RoboCore V2 every library example except the board test passes the preview check and runs
+00:09 +68: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +69: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +70: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +71: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +72: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +73: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +74: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +75: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +76: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +77: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +78: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:09 +79: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:10 +80: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:10 +81: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:10 +82: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:10 +83: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: every toolbox block: the generated sketch checks and runs, with no unsupported calls
+00:11 +84: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: runaway recursion stops with a clear message instead of hanging
+00:11 +85: /home/runner/work/robocore-ide/robocore-ide/test/engine_test.dart: runaway recursion stops with a clear message instead of hanging
+00:12 +86: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: move, turn and distance in the preview board
+00:13 +87: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: move, turn and distance in the preview board
+00:13 +88: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: RoboCore helpers: timer, battery %, LED brightness, edges, stop program
+00:13 +89: /home/runner/work/robocore-ide/robocore-ide/test/blocks_sim_test.dart: RoboCore helpers: timer, battery %, LED brightness, edges, stop program
+00:14 +90: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +91: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +92: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +93: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +94: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +95: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +96: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +97: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +98: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +99: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +100: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +101: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +102: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +103: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +104: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +105: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +106: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +107: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +108: /home/runner/work/robocore-ide/robocore-ide/test/widget_test.dart: first start asks for a name, then Home greets that user
+00:15 +109: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:16 +110: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:16 +111: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:16 +112: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:16 +113: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:16 +114: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:17 +115: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:18 +116: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:18 +117: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:18 +118: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:20 +119: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:20 +120: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:20 +121: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:21 +122: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:21 +123: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:21 +124: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:21 +125: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that works saves a checkpoint; the same project uploaded again does not
+00:22 +126: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that fails saves nothing
+00:22 +127: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState an Upload that fails saves nothing
+00:22 +128: /home/runner/work/robocore-ide/robocore-ide/test/keyboard_test.dart: a switch toggles from the keyboard
+00:22 +129: /home/runner/work/robocore-ide/robocore-ide/test/keyboard_test.dart: a switch toggles from the keyboard
+00:23 +130: /home/runner/work/robocore-ide/robocore-ide/test/history_test.dart: AppState deleting a project forgets its checkpoints
+00:23 +131: /home/runner/work/robocore-ide/robocore-ide/test/keyboard_test.dart: on the yellow top bar the ring is navy whatever the theme
+00:23 +132: /home/runner/work/robocore-ide/robocore-ide/test/keyboard_test.dart: on the yellow top bar the ring is navy whatever the theme
+00:23 +133: /home/runner/work/robocore-ide/robocore-ide/test/keyboard_test.dart: menus: arrow keys move between the rows, Enter picks one, Esc gives the focus back
+00:23 +134: /home/runner/work/robocore-ide/robocore-ide/test/keyboard_test.dart: a split handle moves with a press and drag, not with a two-finger trackpad scroll
+00:23 +135: /home/runner/work/robocore-ide/robocore-ide/test/keyboard_test.dart: on a Mac a field is as tall as the button beside it (no compact desktop density)
+00:23 +136: /home/runner/work/robocore-ide/robocore-ide/test/local_compiler_test.dart: compiler messages become problems in the sketch’s files, or in a library
+00:23 +137: /home/runner/work/robocore-ide/robocore-ide/test/local_compiler_test.dart: a missing setup() or loop() is explained
+00:23 +138: /home/runner/work/robocore-ide/robocore-ide/test/local_compiler_test.dart: sizes, and the JSON after anything arduino-cli printed first
+00:23 +139: /home/runner/work/robocore-ide/robocore-ide/test/local_compiler_test.dart: structured diagnostics come first, and the text log does not repeat them
+00:24 +140: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: blocklyFromLists setup and loop become on start and forever stacks
+00:24 +141: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: blocklyFromLists variables are declared once and shared by set, change and print
+00:24 +142: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: blocklyFromLists old blocks become the hardware-first blocks that mean the same
+00:24 +143: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: blocklyFromLists an empty project still has both hats
+00:24 +144: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: blocklyFromLists every example converts without losing a block
+00:24 +145: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: projects with a Blockly workspace the workspace and its C++ are saved, and the C++ is what the project generates
+00:24 +146: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: projects with a Blockly workspace setBlockly updates the main file until it is edited by hand
+00:24 +147: /home/runner/work/robocore-ide/robocore-ide/test/blockly_test.dart: projects with a Blockly workspace an edit in the old block editor makes the lists the blocks again
+00:24 +148: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: project names are required, plain and unique (except the project being renamed)
+00:24 +149: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: rename and duplicate
+00:24 +150: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: deleting another project keeps the open one open
+00:24 +151: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: the Projects list follows the chips and the filter
+00:24 +152: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: Reset all data: projects, profile and settings go; a new profile gets the starter projects
+00:24 +153: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: Reset also removes the copies of damaged saves set aside and the other preferences
+00:24 +154: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:24 +155: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:24 +156: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:24 +157: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:26 +158: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:27 +159: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:27 +160: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:27 +161: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:27 +162: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +163: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +164: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +165: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +166: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +167: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +168: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +169: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +170: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +171: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +172: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +173: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +174: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +175: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +176: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +177: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +178: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +179: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +180: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +181: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +182: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +183: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +184: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +185: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:28 +186: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:29 +187: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:31 +188: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:31 +189: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +190: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +191: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +192: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +193: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +194: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +195: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +196: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +197: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +198: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +199: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +200: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +201: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +202: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +203: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +204: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +205: /home/runner/work/robocore-ide/robocore-ide/test/projects_test.dart: success toasts hide after 4 s; errors stay until closed
+00:32 +206: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board compiles on the server, flashes every part and reopens the monitor
+00:32 +207: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board compiles on the server, flashes every part and reopens the monitor
+00:32 +208: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board compiles on the server, flashes every part and reopens the monitor
+00:32 +209: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board compiles on the server, flashes every part and reopens the monitor
+00:33 +210: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board compile errors go to Problems and nothing is flashed
+00:33 +211: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board no bootloader answer shows the BOOT + RESET tip
+00:33 +212: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board without a compile server, Upload says how to set one up
+00:33 +213: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board Verify uses the server when one is set
+00:33 +214: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board a board that keeps restarting gets one message and stays connected for Upload
+00:33 +215: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board a board shows only while it is plugged in, and connecting is a click
+00:33 +216: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board serial text goes to the board; unplug and replug are reported
+00:33 +217: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board Stop while compiling cancels the upload, and the late answer is ignored
+00:33 +218: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board Stop while flashing asks the flasher to stop and says the program is incomplete
+00:33 +219: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board Test connection asks the chip its name
+00:33 +220: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board Test connection: a different chip, or no answer
+00:33 +221: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board an Uno project uploads its HEX through the bootloader, on USB (not USB-C)
+00:33 +222: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board an Uno that does not answer its bootloader gets the Uno tip, not BOOT + RESET
+00:33 +223: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board Test connection and Reset board on an Uno use its bootloader and DTR
+00:33 +224: /home/runner/work/robocore-ide/robocore-ide/test/app_state_test.dart: Upload to a real board text without a newline still shows up
+00:33 +225: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +226: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +227: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +228: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +229: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +230: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +231: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +232: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +233: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +234: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +235: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +236: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:34 +237: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +238: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +239: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +240: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +241: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +242: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +243: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +244: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +245: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +246: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +247: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: History: save a checkpoint with a note, compare it with now, go back to it
+00:35 +248: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:35 +249: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:35 +250: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:35 +251: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:35 +252: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +253: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +254: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +255: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +256: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +257: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +258: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +259: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +260: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +261: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +262: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +263: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +264: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +265: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +266: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +267: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +268: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +269: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +270: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +271: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +272: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +273: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +274: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +275: /home/runner/work/robocore-ide/robocore-ide/test/history_dialog_test.dart: Compare says so when nothing changed
+00:36 +276: /home/runner/work/robocore-ide/robocore-ide/test/projects_ui_test.dart: card menu: Duplicate, Rename…, Delete… (with its confirm dialog)
+00:38 +277: /home/runner/work/robocore-ide/robocore-ide/test/projects_ui_test.dart: no projects: the empty state
+00:38 +278: /home/runner/work/robocore-ide/robocore-ide/test/projects_ui_test.dart: an example opens a preview first
+00:39 +279: /home/runner/work/robocore-ide/robocore-ide/test/projects_ui_test.dart: Settings: explanation level, and Reset all data back to Welcome
+00:39 +280: /home/runner/work/robocore-ide/robocore-ide/test/projects_ui_test.dart: status bar board opens Board Setup; Ctrl+B collapses the sidebar
+00:40 +281: All tests passed!
