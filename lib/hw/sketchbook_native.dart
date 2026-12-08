@@ -252,6 +252,13 @@ class FolderStore implements ProjectFolder {
     }
   }
 
+  /// The project's folder, once it has been written (or read); null before. For its history (git_history_native.dart).
+  Future<String?> dirOf(String id) async {
+    await _queue;
+    final s = _saved[id];
+    return s == null ? null : _dir(s.folder);
+  }
+
   @override
   Future<void> reveal([Project? p]) async {
     await _queue;

@@ -17,6 +17,7 @@ import '../hw/download.dart';
 import '../hw/update_check.dart' show ReleaseNotes, UpdateInfo, isNewerVersion, kReleasesPage;
 import '../hw/usb_link.dart';
 import 'cog.dart';
+import 'history.dart';
 import 'models.dart';
 import 'project_folder.dart';
 import 'sim_board.dart';
@@ -197,6 +198,19 @@ class AppState extends ChangeNotifier {
 
   /// Set in the macOS app: asks the user for a projects folder (null when they cancel).
   Future<ProjectFolder?> Function()? chooseFolder;
+
+  /// Set in the desktop apps: a project's history as git in its folder (lib/hw/git_history.dart), or null; then (and in
+  /// the web app) the history is kept with the settings.
+  Future<HistoryStore?> Function(Project p)? gitHistory;
+
+  /// Bumped when the open project is replaced (History → Go back), so the editors load it again ([editorId]).
+  int editorReloads = 0;
+
+  /// Bumped when a checkpoint is saved, so an open History list reads it again.
+  final ValueNotifier<int> historyTick = ValueNotifier(0);
+
+  /// The files as they were when the Upload under way began: saved as a checkpoint if it works.
+  (String, Map<String, String>)? _uploading;
 
   /// Set in the Windows app: the suggested projects folder (Documents\RoboCore).
   Future<ProjectFolder?> Function({String? sub})? defaultFolder;
@@ -1201,7 +1215,8 @@ class AppState extends ChangeNotifier {
     final name = p.name;
     final open = p.id == pid;
     projects.remove(p);
-    unawaited(folder?.remove(p)); // its folder goes to the Trash
+    unawaited(folder?.remove(p)); // its folder goes to the Trash (with its git history)
+    unawaited(PrefsHistory.forget(_prefs, p.id));
     persist(now: true);
     showToast('Deleted $name');
     if (open) {
@@ -1211,6 +1226,115 @@ class AppState extends ChangeNotifier {
     } else {
       notifyListeners();
     }
+  }
+
+  // ---------- history (checkpoints) ----------
+  /// The key the editors know the open project by: it changes when the project is replaced (Go back), so they load
+  /// it again.
+  String editorId(Project p) => editorReloads == 0 ? p.id : '${p.id}~$editorReloads';
+
+  /// Where [p]'s checkpoints are kept: git in its folder on the desktop apps, else with the settings.
+  Future<HistoryStore> historyFor(Project p) async {
+    final git = gitHistory;
+    if (git != null && folder != null) {
+      try {
+        final h = await git(p);
+        if (h != null) return h;
+      } catch (e) {
+        debugPrint('RoboCore: git history unavailable for ${p.name}: $e');
+      }
+    }
+    return PrefsHistory(_prefs, p.id);
+  }
+
+  /// Saves a checkpoint of [p] ([files]: as it is now). Upload's are skipped when nothing changed since the last
+  /// one; Save checkpoint's never are. Null when nothing was saved (or it could not be).
+  Future<Checkpoint?> checkpoint(Project p, {String kind = 'manual', String note = '', Map<String, String>? files}) async {
+    try {
+      final snap = files ?? snapshotOf(p..syncCode());
+      final title = switch (kind) {
+        'upload' => 'Uploaded',
+        'before' => 'Before going back',
+        _ => note.trim().isEmpty ? 'Checkpoint' : note,
+      };
+      final h = await historyFor(p);
+      final c = await h.save(snap, kind: kind, title: title, author: user, force: kind != 'upload' && kind != 'before');
+      if (c != null) historyTick.value++;
+      return c;
+    } catch (e) {
+      debugPrint('RoboCore: could not save a checkpoint of ${p.name}: $e');
+      return null;
+    }
+  }
+
+  /// An Upload worked: the files it sent become a checkpoint.
+  void _uploaded(Project p) {
+    final u = _uploading;
+    _uploading = null;
+    if (u == null || u.$1 != p.id) return;
+    unawaited(checkpoint(p, kind: 'upload', files: u.$2));
+  }
+
+  Future<List<Checkpoint>> checkpoints(Project p) async {
+    try {
+      return await (await historyFor(p)).list();
+    } catch (e) {
+      debugPrint('RoboCore: could not read the history of ${p.name}: $e');
+      return const [];
+    }
+  }
+
+  Future<Map<String, String>?> checkpointFiles(Project p, Checkpoint c) async {
+    try {
+      return await (await historyFor(p)).files(c);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// History → Go back: [p] becomes what checkpoint [c] holds. What it was is saved first ("Before going back"), so
+  /// going back can itself be undone. True when it went back.
+  Future<bool> goBack(Project p, Checkpoint c) async {
+    final h = await historyFor(p);
+    final files = await h.files(c).catchError((Object _) => null);
+    if (files == null) {
+      showToast('That checkpoint can’t be read', body: 'Its files are missing or damaged.', error: true);
+      return false;
+    }
+    final now = snapshotOf(p..syncCode());
+    if (sameSnapshot(now, files)) {
+      showToast('That’s what you have now', body: 'The project is already the same as that checkpoint.', info: true);
+      return false;
+    }
+    final Project back;
+    try {
+      back = projectFromSnapshot(files, p);
+    } catch (_) {
+      showToast('That checkpoint can’t be read', body: 'Its files are missing or damaged.', error: true);
+      return false;
+    }
+    await h.save(now, kind: 'before', title: 'Before going back', author: user).catchError((Object _) => null);
+    final i = projects.indexWhere((x) => x.id == p.id);
+    if (i < 0) return false;
+    projects[i] = back;
+    if (pid == p.id) {
+      problems = [];
+      verified = null;
+      file = 0;
+      closedTabs.clear();
+      _past.clear();
+      _future.clear();
+      editorReloads++;
+    }
+    persist(now: true);
+    final when = whenLabel(c.time);
+    await h
+        .save(snapshotOf(back), kind: 'restore', title: 'Went back to $when', author: user, force: true)
+        .catchError((Object _) => null);
+    historyTick.value++;
+    showToast('Went back to $when', body: 'What you had before is in History too, as “Before going back”.');
+    notifyListeners();
+    return true;
   }
 
   // ---------- saving ----------
@@ -1822,6 +1946,7 @@ class AppState extends ChangeNotifier {
         return;
       }
       if (!p.autosave) saveNow(p);
+      _uploading = (p.id, snapshotOf(p..syncCode()));
       await _buildOnServer(p, flash: true);
       return;
     }
@@ -1835,6 +1960,7 @@ class AppState extends ChangeNotifier {
       return;
     }
     if (!p.autosave) saveNow(p);
+    _uploading = (p.id, snapshotOf(p..syncCode()));
     output.clear();
     final r = await verify(fromUpload: true);
     if (r == null) return;
@@ -1858,6 +1984,7 @@ class AppState extends ChangeNotifier {
     outLine('Uploaded to the preview ${b.name}. The sketch is now running in the simulator.', 'ok');
     busy = null;
     uploadsDone++;
+    _uploaded(p);
     lastRun = r;
     lastRunName = p.name;
     serialPush('— ${b.name} reset —', 'sys');
@@ -2016,6 +2143,7 @@ class AppState extends ChangeNotifier {
       if (!usbOpen) outLine('The Serial Monitor did not reopen by itself. Press Connect in Board Setup to see the output.', 'sys');
       lastRunName = p.name;
       uploadsDone++;
+      _uploaded(p);
       setStatus('Uploaded');
     } else {
       outLine('Upload failed: ${res.message}', 'err');

@@ -24,6 +24,7 @@ import 'pages/welcome_page.dart';
 import 'pages/who_page.dart';
 import 'pins_dialog.dart';
 import 'port_chooser.dart';
+import 'history_dialog.dart' show showHistoryDialog;
 import 'update_dialog.dart' show showThisVersionNotes, showUpdateDialog;
 import 'cog/cog_panel.dart' show CogButton;
 import 'widgets/brand.dart';
@@ -1074,6 +1075,7 @@ class _ProjectName extends StatelessWidget {
       entries: () => [
         MenuEntry('Rename…', icon: 'pencil', onTap: () => showRenameProjectDialog(context, p)),
         MenuEntry('Project settings…', icon: 'sliders', onTap: () => showProjectSettingsDialog(context)),
+        MenuEntry('History…', icon: 'clock', onTap: () => showHistoryDialog(context, p)),
         MenuEntry('Duplicate', icon: 'copy', onTap: () => s.duplicateProject(p)),
         MenuEntry('Download ${p.files.length == 1 ? p.files.first.name : '.zip'}', icon: 'download', onTap: () => s.downloadProject(p)),
         MenuEntry.line,

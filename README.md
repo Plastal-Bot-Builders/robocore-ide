@@ -107,6 +107,15 @@ the board (`lib/state/project_folder.dart`, `lib/hw/sketchbook_native.dart`, `ma
 Arduino sketches already in that folder show up as code projects, File → Open Sketch… copies one in, and a deleted
 project's folder goes to the Trash.
 
+Project history (the project menu → History…): each Upload that works saves a checkpoint of the project, and Save
+checkpoint saves one with a note; Compare shows the lines put in and taken out since, and Go back makes the project
+what it was (saving what it is now first, as "Before going back"). With a projects folder the checkpoints are a real
+git history in each project's folder, one commit per checkpoint on `main`, which git, GitHub Desktop or VS Code can
+open; RoboCore writes git's files itself, so nobody needs git installed (`lib/hw/git_objects.dart`,
+`lib/hw/git_history_native.dart`). A folder that already holds someone else's git repository, or sits inside one, is
+left alone. Without a folder (and in the web app) the newest 20 checkpoints are kept with the settings
+(`lib/state/history.dart`).
+
 The macOS app works offline, for schools and hubs without steady internet: it compiles on the Mac itself, as the
 Arduino IDE does, with arduino-cli and the board tools inside the app (`lib/hw/local_compiler_native.dart`). There is
 one DMG for each kind of Mac (Apple silicon, Intel), each with an offline bundle made by

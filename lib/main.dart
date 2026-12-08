@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart' show SemanticsBinding;
 import 'package:url_launcher/url_launcher.dart' show LaunchMode, launchUrl;
 
+import 'hw/git_history.dart';
 import 'hw/local_compiler.dart';
 import 'hw/sketchbook.dart';
 import 'hw/update_check.dart' show fetchUpdateInfo;
@@ -36,6 +37,8 @@ Future<void> main() async {
       state.defaultFolder = defaultProjectsFolder;
       state.folderAt = projectsFolderAt;
       state.folder = await restoreProjectsFolder();
+      // Each project's history (checkpoints) is git in its folder.
+      state.gitHistory = (p) => gitHistoryFor(state.folder, p);
     }
     await state.load();
     if (canOpenSketch) state.pickSketch = pickSketch;

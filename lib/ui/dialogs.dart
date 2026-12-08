@@ -86,8 +86,12 @@ Future<void> leaveProject(BuildContext context, {required VoidCallback then}) as
 }
 
 class DialogFrame extends StatelessWidget {
-  const DialogFrame({super.key, required this.title, this.subtitle, this.body, required this.actions, this.onSubmit});
+  const DialogFrame(
+      {super.key, required this.title, this.subtitle, this.body, required this.actions, this.onSubmit, this.width = 500});
   final String title;
+
+  /// Wider for what needs it (History's Compare); never wider than the window.
+  final double width;
   final String? subtitle;
   final Widget? body;
   final List<Widget> actions;
@@ -126,7 +130,7 @@ class DialogFrame extends StatelessWidget {
       elevation: 0,
       insetPadding: const EdgeInsets.all(16),
       child: Container(
-        width: 500,
+        width: width,
         decoration: BoxDecoration(
           color: c.raised,
           border: Border.all(color: c.line),

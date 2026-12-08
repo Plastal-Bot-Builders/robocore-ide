@@ -203,7 +203,7 @@ class _EditorPageState extends State<EditorPage> with TickerProviderStateMixin {
           ? const BlocksView()
           : Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
               _codeBanner(context, s, c, p, fi),
-              Expanded(child: CodeView(key: _codeKeyFor(p.id, fi), initial: f.content, fileName: f.name, errorLines: errLines)),
+              Expanded(child: CodeView(key: _codeKeyFor(s.editorId(p), fi), initial: f.content, fileName: f.name, errorLines: errLines)),
             ]);
     } else {
       // Both editors stay loaded while the project is open, so Blocks ↔ C++ is quick and Blockly keeps its
@@ -467,7 +467,7 @@ class _EditorPageState extends State<EditorPage> with TickerProviderStateMixin {
   Widget _blocklyArea(AppState s, RC c, Project p, double width) {
     final editor = BlocklyEditor(
       key: _blockly,
-      projectId: p.id,
+      projectId: s.editorId(p),
       json: p.blockly ?? blocklyFromLists(p.setup, p.loop),
       tidy: p.blockly == null,
       options: {
@@ -544,7 +544,7 @@ class _EditorPageState extends State<EditorPage> with TickerProviderStateMixin {
                   // (Shown again after the pane was shut, it holds its page colour until WebKit has drawn it: _Shown.)
                   child: MonacoEditor(
                     key: _preview,
-                    fileKey: '${p.id}/blocks.cpp',
+                    fileKey: '${s.editorId(p)}/blocks.cpp',
                     text: p.blocklyCode ?? p.generate(),
                     readOnly: true,
                     options: _monacoOptions(s, c),
@@ -653,7 +653,7 @@ class _EditorPageState extends State<EditorPage> with TickerProviderStateMixin {
     final f = p.files[fi];
     return MonacoEditor(
       key: _monaco,
-      fileKey: '${p.id}/${f.name}',
+      fileKey: '${s.editorId(p)}/${f.name}',
       text: f.content,
       options: _monacoOptions(s, c),
       problems: [
