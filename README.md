@@ -47,6 +47,20 @@ Every push to `main` runs `.github/workflows/build.yml`. It analyzes and tests t
 | macOS | `robocore-ide-macos.zip` with `RoboCore.app` (artifact). It isn't notarized: the first time, right-click it and choose **Open** |
 | iOS | Unsigned `Runner.app` (artifact). Store or TestFlight builds need an Apple developer account and signing. |
 
+## Telling people about a new version
+
+The installed apps (not the web app, which is always the latest) look for a newer version when they start, and when
+someone presses **Check for updates** (Settings → General, or About). They read
+`https://www.plastalbotbuilders.com/robocore/latest.json` (the website repository's `public/robocore/latest.json`)
+and, only if that can't be read, GitHub's latest release (`lib/hw/update_check.dart`). A newer version puts a banner
+under the top bar; its **What's new** shows the notes of every version since the one installed, with **Skip this
+version**, **Not now** and **Download** (**Update now** on Windows, which installs it itself). About → What's new
+shows the installed version's notes (`lib/ui/update_dialog.dart`).
+
+After a release, in the website repository: raise `IDE_VERSION` and put the version's notes at the top of
+`latest.json`, in plain words for a learner or teacher (`src/components/RoboCore/README.md` there says how). The
+website's build stops if the two versions differ.
+
 ## Project layout
 
 ```

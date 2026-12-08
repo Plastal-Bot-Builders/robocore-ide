@@ -5,6 +5,7 @@ import '../state/app_state.dart';
 import '../theme.dart';
 import 'app_scope.dart';
 import 'dialogs.dart' show DialogFrame, leaveProject;
+import 'update_dialog.dart' show CheckForUpdatesButton, canCheckForUpdates, showThisVersionNotes;
 import 'widgets/brand.dart';
 import 'widgets/common.dart';
 import 'widgets/menu.dart';
@@ -177,6 +178,14 @@ class _AboutDialog extends StatelessWidget {
             ]),
           ),
         ]),
+        // The installed apps: what this version brought, and whether a newer one is out (the web app is the latest).
+        if (canCheckForUpdates(AppScope.read(context))) ...[
+          const SizedBox(height: 12),
+          Wrap(spacing: 8, runSpacing: 8, children: [
+            const CheckForUpdatesButton(),
+            Btn('What’s new', icon: 'book', kind: BtnKind.plain, onTap: () => showThisVersionNotes(context)),
+          ]),
+        ],
         const SizedBox(height: 16),
         for (final l in lines)
           Padding(
@@ -184,7 +193,7 @@ class _AboutDialog extends StatelessWidget {
             child: Text(l, style: tBody(c, size: 13, color: c.muted, height: 18 / 13)),
           ),
         const SizedBox(height: 6),
-        Text('Designed in Zambia by Plastal-Bot Builders.', style: tBody(c, size: 13, height: 18 / 13)),
+        Text('Designed and built in Zambia by Plastal-Bot Builders.', style: tBody(c, size: 13, height: 18 / 13)),
       ]),
       actions: [
         Btn('Licences', onTap: () => showLicensePage(

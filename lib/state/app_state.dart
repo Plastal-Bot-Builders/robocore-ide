@@ -14,7 +14,7 @@ import '../engine/zip.dart';
 import '../hw/cog_client.dart';
 import '../hw/compile_client.dart';
 import '../hw/download.dart';
-import '../hw/update_check.dart' show isNewerVersion, kReleasesPage;
+import '../hw/update_check.dart' show ReleaseNotes, UpdateInfo, isNewerVersion, kReleasesPage;
 import '../hw/usb_link.dart';
 import 'cog.dart';
 import 'models.dart';
@@ -769,21 +769,87 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// Asks [latest] for the newest release and, when it is newer than [current], keeps it for the status bar and says
-  /// so once in a toast. Any failure is silent.
-  Future<void> checkForUpdate(String current, Future<({String version, String url})?> Function() latest) async {
+  /// Asks [latest] for the newest version and, when it is newer than [current], keeps it and its notes for the update
+  /// banner. The check at start is silent when it fails and says nothing about a version someone chose to skip;
+  /// [manual] ("Check for updates") always shows a newer version. Answers 'newer', 'latest', 'skipped' or 'failed'.
+  Future<String> checkForUpdate(String current, Future<UpdateInfo?> Function() latest, {bool manual = false}) async {
     appVersion = current;
+    if (manual) {
+      checkingUpdate = true;
+      notifyListeners();
+    }
     final r = await latest();
-    if (r == null || !isNewerVersion(r.version, current)) return;
-    updateVersion = r.version;
-    updateUrl = r.url;
-    updateDismissed = false;
-    notifyListeners(); // the update banner shows under the top bar
+    checkingUpdate = false;
+    if (r != null) updateInfo = r;
+    final String answer;
+    if (r == null) {
+      answer = 'failed';
+    } else if (!isNewerVersion(r.version, current)) {
+      answer = 'latest';
+    } else if (!manual && _prefs?.getString(_kSkippedUpdate) == r.version) {
+      answer = 'skipped';
+    } else {
+      updateVersion = r.version;
+      updateUrl = r.url;
+      updateNotes = r.notesSince(current);
+      updateDismissed = false;
+      answer = 'newer'; // the update banner shows under the top bar
+    }
+    notifyListeners();
+    return answer;
   }
 
-  // ---------- the update banner and the one-click update (the Windows app; others open the release page) ----------
-  /// This app's version (set by checkForUpdate).
+  /// "Check for updates" (Settings, About): asks now, even about a skipped version. Null [fetchLatest] (the web app,
+  /// which is always the latest) answers 'latest'.
+  Future<String> checkForUpdateNow() async {
+    final f = fetchLatest, v = appVersion;
+    if (f == null || v == null) return 'latest';
+    return checkForUpdate(v, f, manual: true);
+  }
+
+  /// "Skip this version": no banner or top-bar button for [updateVersion] at start any more; the next version shows
+  /// as usual, and "Check for updates" still finds this one.
+  Future<void> skipUpdate() async {
+    final v = updateVersion;
+    if (v == null || updatePhase == 'downloading') return;
+    await _prefs?.setString(_kSkippedUpdate, v);
+    updateVersion = null;
+    updateUrl = null;
+    updateNotes = const [];
+    updateDismissed = false;
+    updatePhase = '';
+    notifyListeners();
+  }
+
+  static const _kSkippedUpdate = 'rc-skipped-update';
+
+  /// The notes of the version this app is ("What's new" after an update, and in About), read if not read yet. Null
+  /// when they can't be read or the file has none for this version.
+  Future<ReleaseNotes?> notesForThisVersion() async {
+    final v = appVersion;
+    if (v == null) return null;
+    final have = updateInfo?.notesFor(v);
+    if (have != null) return have;
+    final f = fetchLatest;
+    if (f == null) return null;
+    final r = await f();
+    if (r != null) updateInfo = r;
+    return r?.notesFor(v);
+  }
+
+  // ---------- the update banner and the one-click update (the Windows app; others open the download page) ----------
+  /// This app's version (set by main.dart at start, and by checkForUpdate).
   String? appVersion;
+
+  /// Set by main.dart in the installed apps: reads the newest version and its notes (fetchUpdateInfo).
+  Future<UpdateInfo?> Function()? fetchLatest;
+
+  /// The last answer from [fetchLatest], and the notes of the versions newer than this one (newest first).
+  UpdateInfo? updateInfo;
+  List<ReleaseNotes> updateNotes = const [];
+
+  /// "Check for updates" is asking.
+  bool checkingUpdate = false;
 
   /// "Later": the banner hides until the next start; a small "Update to …" button stays in the top bar.
   bool updateDismissed = false;

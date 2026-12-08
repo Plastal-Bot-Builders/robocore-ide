@@ -8,6 +8,7 @@ import '../../theme.dart';
 import '../app_scope.dart';
 import '../cog/cog_panel.dart' show CogMark;
 import '../dialogs.dart' show DialogFrame, RadioDot;
+import '../update_dialog.dart' show CheckForUpdatesButton, canCheckForUpdates;
 import '../widgets/common.dart';
 import '../widgets/ui_scale.dart';
 import 'home_page.dart';
@@ -178,6 +179,10 @@ class SettingsPage extends StatelessWidget {
       row('Language', RcSelect<String>(value: st.lang, width: 130, label: 'Language', items: const [('English', 'English')], onChanged: (_) {})),
       row('Auto-save projects', RcSwitch(value: st.autosave, label: 'Auto-save projects', onChanged: (v) => s.updateSettings((x) => x.autosave = v)),
           hint: 'Saves a moment after each change, and before upload.'),
+      // The installed apps (the web app is always the latest).
+      if (canCheckForUpdates(s))
+        row('Updates', const CheckForUpdatesButton(),
+            hint: s.appVersion == null ? 'RoboCore looks for a newer version when it starts.' : 'You have RoboCore ${s.appVersion}. It looks for a newer one when it starts.'),
       row('Reset all data', Btn('Reset…', icon: 'trash', onTap: () => _confirmReset(context)),
           hint: 'Deletes this device’s projects, profile and settings.'),
     ]);

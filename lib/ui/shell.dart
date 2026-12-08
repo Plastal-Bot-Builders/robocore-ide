@@ -24,6 +24,7 @@ import 'pages/welcome_page.dart';
 import 'pages/who_page.dart';
 import 'pins_dialog.dart';
 import 'port_chooser.dart';
+import 'update_dialog.dart' show showThisVersionNotes, showUpdateDialog;
 import 'cog/cog_panel.dart' show CogButton;
 import 'widgets/brand.dart';
 import 'widgets/common.dart';
@@ -58,7 +59,7 @@ class _ShellState extends State<Shell> {
         actions: [
           Btn('What’s new', kind: BtnKind.plain, onTap: () {
             Navigator.of(dctx).pop();
-            s.openUrl?.call(s.whatsNewUrl);
+            showThisVersionNotes(context);
           }),
           Btn('Got it', icon: 'check', kind: BtnKind.primary, onTap: () => Navigator.of(dctx).pop()),
         ],
@@ -657,7 +658,7 @@ class TopBar extends StatelessWidget {
 }
 
 /// A newer version is out: navy, full width, under the top bar. Offer → downloading → ready to restart (the Windows
-/// app updates itself) or, elsewhere, Update now opens the release page.
+/// app updates itself) or, elsewhere, Download opens the download page. What’s new shows the notes (update_dialog.dart).
 class UpdateBanner extends StatelessWidget {
   const UpdateBanner({super.key, this.phone = false});
   final bool phone;
@@ -704,12 +705,13 @@ class UpdateBanner extends StatelessWidget {
     final actions = <Widget>[
       if (phase == '') ...[
         Hover(
-          onTap: () => s.openUrl?.call(s.updateUrl ?? ''),
+          onTap: () => showUpdateDialog(context),
           builder: (context, h) => Text('What’s new',
               style: TextStyle(fontFamily: fBody, fontSize: 15, fontWeight: FontWeight.w600, color: kBrand, decoration: TextDecoration.underline, decorationColor: kBrand)),
         ),
         button('Later', s.dismissUpdate),
-        button('Update now', s.updateNow, primary: true, icon: 'download'),
+        // The Windows app downloads and installs it; the others open the download page.
+        button(s.downloadUpdate != null ? 'Update now' : 'Download', s.updateNow, primary: true, icon: 'download'),
       ],
       if (phase == 'downloading') button('Cancel', s.cancelUpdate),
       if (phase == 'ready') ...[
