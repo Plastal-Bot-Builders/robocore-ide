@@ -3,6 +3,7 @@
 //   sketch contains MAKE_ERROR  -> compile error on line 3 (exit 1)
 //   sketch contains MAKE_LINK   -> missing loop() link error (exit 1)
 //   sketch contains MAKE_SLOW   -> hangs (to test the timeout)
+//   sketch contains MAKE_ECHO   -> compile error that quotes line 2 of the sketch (to test hiding secrets)
 //   otherwise                   -> writes the build files and reports success
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
@@ -25,6 +26,22 @@ const src = readFileSync(path.join(sketchDir, main), 'utf8');
 const files = readdirSync(sketchDir);
 
 if (src.includes('MAKE_SLOW')) setTimeout(() => {}, 60_000);
+else if (src.includes('MAKE_ECHO')) {
+  // Like gcc quoting a line it could not parse (e.g. from an #included file): line 2 comes back in the output.
+  const p = path.join(sketchDir, main);
+  const line = src.split('\n')[1] ?? '';
+  console.log(JSON.stringify({
+    compiler_out: '',
+    compiler_err: `${p}:2:1: error: '${line}' does not name a type\n    2 | ${line}\n`,
+    builder_result: {
+      build_path: build,
+      diagnostics: [{ severity: 'ERROR', message: `'${line}' does not name a type`, file: p, line: 2, column: 1 }],
+    },
+    success: false,
+    error: 'exit status 1',
+  }));
+  process.exit(1);
+}
 else if (src.includes('MAKE_ERROR')) {
   const p = path.join(sketchDir, main);
   console.log(JSON.stringify({

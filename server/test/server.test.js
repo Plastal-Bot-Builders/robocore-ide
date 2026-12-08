@@ -67,6 +67,19 @@ test('compile errors point at the user file and line, without server paths', asy
   assert.match(j.log, /Bad\.ino:3:5/);
 });
 
+test('server secrets never come back in compiler output', async () => {
+  const secret = 'sk-test-0123456789abcdef';
+  process.env.RC_TEST_API_KEY = secret;
+  try {
+    const r = await post({ board: 'v2', files: [{ name: 'Echo.ino', content: `// MAKE_ECHO\n${secret}\n` }] });
+    const text = await r.text();
+    assert.ok(!text.includes(secret), 'the secret must be hidden');
+    assert.match(text, /\[hidden\]/);
+  } finally {
+    delete process.env.RC_TEST_API_KEY;
+  }
+});
+
 test('a missing loop() is explained', async () => {
   const j = await (await post({ board: 'v2', files: [{ name: 'NoLoop.ino', content: 'void setup(){} // MAKE_LINK' }] })).json();
   assert.equal(j.ok, false);
@@ -91,6 +104,8 @@ test('rejects bad requests', async () => {
     [{ board: 'v2', files: [] }, 400, /at least one file/],
     [{ board: 'v2', files: [{ name: '../evil.ino', content: '' }] }, 400, /not an allowed file name/],
     [{ board: 'v2', files: [{ name: 'a.exe', content: '' }] }, 400, /not an allowed file name/],
+    [{ board: 'v2', files: [{ name: 'A.ino', content: '' }, { name: 'build_opt.h', content: '-DX' }] }, 400, /compiler settings/],
+    [{ board: 'v2', files: [{ name: 'A.ino', content: '' }, { name: 'Build_Opt.h', content: '-DX' }] }, 400, /compiler settings/],
     [{ board: 'v2', files: [{ name: 'x.h', content: '' }] }, 400, /one \.ino/],
     [{ board: 'v2', files: [{ name: 'A.ino', content: '' }, { name: 'a.ino', content: '' }] }, 400, /Two files/],
     [{ board: 'v2', files: [{ name: 'Big.ino', content: 'x'.repeat(200_001) }] }, 413, /too big/],

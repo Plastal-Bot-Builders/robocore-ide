@@ -15,6 +15,10 @@ export const LIMITS = {
 
 const NAME = /^[A-Za-z][A-Za-z0-9_-]{0,63}\.(ino|h|hpp|c|cpp)$/;
 
+// File names the build reads as settings, not as code. The ESP32 core hands a sketch's build_opt.h to the compiler
+// as extra command-line options, so a sketch could use it to change what the compiler does on this server.
+const RESERVED = new Set(['build_opt.h']);
+
 export { RequestError };
 
 // Checks the JSON body. Returns { boardId, board, files, main }.
@@ -36,6 +40,9 @@ export function validateRequest(body) {
       throw new RequestError(400, `"${String(f.name).slice(0, 80)}" is not an allowed file name. Use letters, numbers, _ or - and end in .ino, .h, .hpp, .c or .cpp.`);
     }
     const key = f.name.toLowerCase();
+    if (RESERVED.has(key)) {
+      throw new RequestError(400, `${f.name} can't be part of a sketch here: the ESP32 build reads it as compiler settings. Give it another name.`);
+    }
     if (seen.has(key)) throw new RequestError(400, `Two files are called ${f.name}.`);
     seen.add(key);
     const bytes = Buffer.byteLength(f.content, 'utf8');
@@ -89,6 +96,21 @@ function cliEnv(cfg) {
   return env;
 }
 
+// Server secrets (such as the Cog keys) that must never come back in compiler output, for example from a sketch that
+// #includes a file under /proc. Read from the variables whose names say they hold a key, token, secret or password;
+// comma-separated lists are split. Values under 8 characters are skipped: hiding them would hide ordinary words.
+export function secretValues(env = process.env) {
+  const out = [];
+  for (const [k, v] of Object.entries(env)) {
+    if (!v || !/KEY|TOKEN|SECRET|PASSWORD/i.test(k)) continue;
+    for (const part of v.split(',')) {
+      const s = part.trim();
+      if (s.length >= 8) out.push([s, '[hidden]']);
+    }
+  }
+  return out;
+}
+
 // Compiles a validated request. Resolves to the JSON body for the IDE.
 export async function compileSketch(req, cfg) {
   const started = Date.now();
@@ -99,6 +121,7 @@ export async function compileSketch(req, cfg) {
   const sketchDir = path.join(work, sketchName);
   const buildDir = path.join(work, 'build');
   const scrubPaths = [
+    ...secretValues(),
     [sketchDir + path.sep, ''],
     [sketchDir, sketchName],
     [buildDir, '<build>'],
